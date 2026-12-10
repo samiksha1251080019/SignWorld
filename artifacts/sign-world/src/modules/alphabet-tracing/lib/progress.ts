@@ -90,3 +90,16 @@ export function saveCharacterCompletion(params: {
 
   return nextMap;
 }
+
+/* Clear all tracing progress. Intended to run once on every app (re)load so
+   completed letters do not persist across website restarts. */
+export function resetTracingProgress(): void {
+  if (typeof window === 'undefined' || !window.localStorage) {
+    return;
+  }
+  try {
+    window.localStorage.removeItem(STORAGE_KEY);
+  } catch {
+    // Ignore storage errors safely.
+  }
+}

@@ -91,6 +91,8 @@ No commented-out legacy code or unreachable code remains in the files touched.
 - `artifacts/sign-world/src/pages/quiz.tsx` — quiz page wrapper + New round button wired to `Quiz.restart()`
 
 ### Modified
+- `artifacts/sign-world/src/modules/alphabet-tracing/lib/progress.ts` — added `resetTracingProgress()`; `MOVING_SIGN_LETTERS` import fix
+- `artifacts/sign-world/src/main.tsx` — calls `resetTracingProgress()` on every app (re)load
 - `artifacts/sign-world/src/modules/alphabet-flashcards/data/flashcards.ts` — added `signImage`, import shared `MOVING_SIGN_LETTERS`
 - `artifacts/sign-world/src/modules/alphabet-flashcards/components/Flashcard.tsx` — render sign image on front face
 - `artifacts/sign-world/src/modules/alphabet-flashcards/data/flashcards.test.ts` — assert sign image files exist
@@ -125,6 +127,7 @@ No ESLint is configured in this repository, so no lint run was applicable.
 - The build (`vite build`) requires `PORT` and `BASE_PATH` environment variables (Replit-specific config in `vite.config.ts`); this is pre-existing and unrelated to these changes.
 - No ESLint/Prettier tooling is configured in the repository.
 - The quiz has no persisted high score (state resets on navigation/refresh) — intentional scope boundary, not a regression.
+- Tracing progress now resets on every website reload (cleared from localStorage on app mount), per user request.
 
 ---
 
