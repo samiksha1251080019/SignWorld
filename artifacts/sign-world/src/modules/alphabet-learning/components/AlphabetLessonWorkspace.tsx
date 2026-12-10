@@ -18,7 +18,7 @@ export function AlphabetLessonWorkspace() {
       <section className="sw-learn-heading sw-page-in">
         <div>
           <Link className="sw-nav-link" data-testid="link-back-home" href="/">
-            <ArrowLeft aria-hidden="true" size={14} /> Back to Sign World
+            <ArrowLeft aria-hidden="true" size={14} /> Back to SignBridge
           </Link>
           <h1 className="sw-learn-title">
             Let’s learn <span>A–Z</span>

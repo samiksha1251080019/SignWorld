@@ -17,7 +17,7 @@ export function AppShell({ children }: AppShellProps) {
             <BookOpen size={21} strokeWidth={2.5} />
           </span>
           <span>
-            <span className="sw-brand-name">Sign World</span>
+            <span className="sw-brand-name">SignBridge</span>
             <span className="sw-brand-sub">a little room to learn</span>
           </span>
         </Link>
@@ -38,6 +38,14 @@ export function AppShell({ children }: AppShellProps) {
             href="/practice"
           >
             Trace Letters <ArrowUpRight aria-hidden="true" size={14} />
+          </Link>
+          <Link
+            aria-current={location === '/flashcards' ? 'page' : undefined}
+            className={`sw-nav-link ${location === '/flashcards' ? 'sw-nav-link-active' : ''}`}
+            data-testid="link-flashcards-nav"
+            href="/flashcards"
+          >
+            Flashcards <ArrowUpRight aria-hidden="true" size={14} />
           </Link>
         </nav>
       </header>

@@ -70,7 +70,7 @@ export function TracingWorkspace() {
               data-testid="link-trace-back-home"
               href="/"
             >
-              <ArrowLeft aria-hidden="true" size={14} /> Back to Sign World
+              <ArrowLeft aria-hidden="true" size={14} /> Back to SignBridge
             </Link>
             <h1 className="sw-trace-title">
               Trace <span>Letter {character.display}</span>

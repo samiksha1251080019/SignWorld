@@ -7,6 +7,8 @@ import { TooltipProvider } from '@/components/ui/tooltip';
 import Home from '@/pages/home';
 import Learn from '@/pages/learn';
 import Practice from '@/pages/practice';
+import Flashcards from '@/pages/flashcards';
+import Quiz from '@/pages/quiz';
 import NotFound from '@/pages/not-found';
 import {
   Route,
@@ -26,6 +28,8 @@ function Router() {
         <Route path="/" component={Home} />
         <Route path="/learn" component={Learn} />
         <Route path="/practice" component={Practice} />
+        <Route path="/flashcards" component={Flashcards} />
+        <Route path="/quiz" component={Quiz} />
         <Route component={NotFound} />
       </Switch>
     </RoutedErrorBoundary>

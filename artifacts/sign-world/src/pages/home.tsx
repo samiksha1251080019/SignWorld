@@ -50,6 +50,33 @@ export default function Home() {
           </p>
         </div>
       </section>
+
+      <section className="sw-home-modules sw-shell" aria-labelledby="home-modules-title">
+        <div className="sw-home-module-copy">
+          <p className="sw-eyebrow">Keep exploring</p>
+          <h2 id="home-modules-title" className="sw-strip-title">Pick a way to learn</h2>
+        </div>
+        <article className="sw-home-module-card">
+          <div className="sw-module-letter" aria-hidden="true">A<span>z</span></div>
+          <div className="sw-module-details">
+            <h3>Alphabet Flashcards</h3>
+            <p>Learn letters and discover everyday objects with colourful interactive flashcards.</p>
+            <Link className="sw-button sw-module-cta" data-testid="button-start-flashcards" href="/flashcards">
+              Start Flashcards <ArrowRight size={19} strokeWidth={2.5} />
+            </Link>
+          </div>
+        </article>
+        <article className="sw-home-module-card">
+          <div className="sw-module-letter" aria-hidden="true">Q<span>u</span></div>
+          <div className="sw-module-details">
+            <h3>Sign Quiz</h3>
+            <p>Look at the sign and pick the matching letter. How many can you get right?</p>
+            <Link className="sw-button sw-module-cta" data-testid="button-start-quiz" href="/quiz">
+              Start Quiz <ArrowRight size={19} strokeWidth={2.5} />
+            </Link>
+          </div>
+        </article>
+      </section>
     </main>
   );
 }
